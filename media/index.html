@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Ricky "RikRok" Ducent | Media &amp; Podcast Guest Page</title>
+<meta name="description" content="Co-writer of &quot;It Wasn't Me&quot; and &quot;Angel&quot;. Topics, a read-aloud intro, bio, credits and photos for podcast hosts.">
+<meta property="og:title" content="Ricky &quot;RikRok&quot; Ducent | Media &amp; Podcast Guest Page">
+<meta property="og:description" content="Co-writer of &quot;It Wasn't Me&quot; and &quot;Angel&quot;. Everything a podcast host needs in one place.">
+<meta property="og:image" content="https://lp.gigfanatic.com/media/assets/og.jpg">
+<meta property="og:url" content="https://lp.gigfanatic.com/media/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #12142b;
+    --ink-soft: #4a4d6b;
+    --body: #2b2d47;
+    --navy: #0A0D24;
+    --offwhite: #E8E9F0;
+    --cyan: #2AA9D5;
+    --cyan-dark: #0d95c2;
+    --cyan-bg: #e8f6fc;
+    --orange: #e2703a;
+    --card-bg: #f6f7fb;
+    --border: #e3e5f0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; color: var(--ink); background: #fff; line-height: 1.65; }
+  a { color: var(--cyan-dark); }
+
+  /* Hero */
+  .hero { background: var(--navy); color: var(--offwhite); }
+  .hero-inner { max-width: 1000px; margin: 0 auto; padding: 56px 24px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; }
+  .eyebrow { color: var(--cyan); font-weight: 600; letter-spacing: .1em; text-transform: uppercase; font-size: 13px; margin-bottom: 12px; }
+  .hero h1 { font-size: 44px; line-height: 1.15; font-weight: 800; color: #fff; margin-bottom: 14px; }
+  .hero h1 .nick { color: var(--cyan); }
+  .hero .tag { font-size: 19px; color: var(--offwhite); margin-bottom: 26px; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 28px; }
+  .stat { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 10px; padding: 12px 16px; }
+  .stat b { display: block; font-size: 22px; color: #fff; line-height: 1.2; }
+  .stat span { font-size: 13px; color: #b9bbd0; }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; }
+  .jump a { color: #fff; text-decoration: none; font-size: 14px; font-weight: 500; border: 1px solid rgba(255,255,255,.25); border-radius: 999px; padding: 7px 14px; }
+  .jump a:hover { border-color: var(--cyan); color: var(--cyan); }
+  .hero-photo img { width: 100%; height: auto; display: block; border-radius: 14px; box-shadow: 0 20px 50px rgba(0,0,0,.45); }
+
+  /* Sections */
+  main { max-width: 760px; margin: 0 auto; padding: 24px 24px 64px; }
+  section { padding-top: 48px; }
+  h2 { font-size: 27px; font-weight: 700; margin-bottom: 8px; }
+  .note { color: var(--ink-soft); font-size: 15px; margin-bottom: 20px; }
+  p { font-size: 17px; color: var(--body); margin-bottom: 16px; }
+
+  ol.topics { list-style: none; counter-reset: t; }
+  ol.topics li { counter-increment: t; position: relative; background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px 18px 64px; margin-bottom: 12px; font-size: 16px; color: var(--body); }
+  ol.topics li::before { content: counter(t); position: absolute; left: 20px; top: 18px; width: 30px; height: 30px; border-radius: 50%; background: var(--cyan); color: #fff; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; }
+  ol.topics li strong { display: block; color: var(--ink); font-size: 17px; margin-bottom: 4px; }
+
+  .copy-card { position: relative; background: var(--cyan-bg); border-left: 4px solid var(--cyan); border-radius: 10px; padding: 22px 22px 18px; }
+  .copy-card p { margin-bottom: 0; font-size: 17px; }
+  .copy-btn { margin-top: 14px; font-family: inherit; font-size: 14px; font-weight: 600; background: var(--ink); color: #fff; border: none; border-radius: 8px; padding: 9px 16px; cursor: pointer; }
+  .copy-btn:hover { background: var(--cyan-dark); }
+
+  ul.credits { list-style: none; }
+  ul.credits li { position: relative; padding-left: 28px; margin-bottom: 12px; font-size: 16px; color: var(--body); }
+  ul.credits li::before { content: ""; position: absolute; left: 0; top: 9px; width: 10px; height: 10px; border-radius: 50%; background: var(--orange); }
+
+  .photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 18px; }
+  .photo { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+  .photo img { width: 100%; aspect-ratio: 3/4; object-fit: cover; display: block; }
+  .photo div { padding: 10px 12px; font-size: 14px; }
+  .photo b { display: block; color: var(--ink); }
+  .dl-all { display: inline-block; background: var(--orange); color: #fff; text-decoration: none; font-weight: 700; border-radius: 8px; padding: 13px 22px; font-size: 16px; }
+  .dl-all:hover { opacity: .92; }
+
+  .contact { background: var(--navy); color: var(--offwhite); border-radius: 14px; padding: 28px; }
+  .contact h2 { color: #fff; }
+  .contact p { color: var(--offwhite); margin-bottom: 6px; }
+  .contact a { color: var(--cyan); font-weight: 600; }
+
+  footer { text-align: center; color: var(--ink-soft); font-size: 13px; padding: 0 24px 40px; }
+  footer a { color: var(--ink-soft); }
+
+  @media (max-width: 820px) {
+    .hero-inner { grid-template-columns: 1fr; gap: 32px; padding: 40px 20px; }
+    .hero-photo { max-width: 360px; }
+    .hero h1 { font-size: 34px; }
+  }
+  @media (max-width: 560px) {
+    .photos { grid-template-columns: 1fr 1fr; }
+    ol.topics li { padding-left: 58px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">Media &amp; podcast guest page</div>
+      <h1>Ricky <span class="nick">&ldquo;RikRok&rdquo;</span> Ducent</h1>
+      <p class="tag">Co-writer of &ldquo;It Wasn&rsquo;t Me&rdquo; and &ldquo;Angel&rdquo;. Teaches songwriters how to write the chorus first.</p>
+      <div class="stats">
+        <div class="stat"><b>1.5B+</b><span>Spotify streams, &ldquo;It Wasn&rsquo;t Me&rdquo;</span></div>
+        <div class="stat"><b>10M+</b><span>copies sold, #1 album</span></div>
+        <div class="stat"><b>Hundreds</b><span>of songs written with Shaggy</span></div>
+      </div>
+      <nav class="jump">
+        <a href="#topics">Topics</a>
+        <a href="#intro">Read-aloud intro</a>
+        <a href="#bio">Bio</a>
+        <a href="#photos">Photos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="hero-photo">
+      <img src="assets/ricky-ducent-headshot-1-web.jpg" alt="Ricky &quot;RikRok&quot; Ducent" width="600" height="900">
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section id="topics">
+    <h2>Topics I can talk about</h2>
+    <p class="note">Pick one, or mix and match for your audience.</p>
+    <ol class="topics">
+      <li><strong>Why my biggest hits started with the chorus.</strong>&ldquo;It Wasn&rsquo;t Me&rdquo; and &ldquo;Angel&rdquo; were both written chorus first, and I had no idea at the time. I had success and no clue how it happened. I&rsquo;ll explain how I finally worked it out years later, and why it&rsquo;s now the only way I write.</li>
+      <li><strong>What a radio morning show taught me about my own songs.</strong>Before that job I&rsquo;d released a whole album and nothing happened. Watching which songs made it onto the show, I started to see why mine wouldn&rsquo;t stand up next to them.</li>
+      <li><strong>The $20,000 album nobody heard.</strong>After the Shaggy hits, two friends and I started a label and made exactly the music we liked. It flopped, because none of it was made for anyone else. What that taught me about writing for an audience.</li>
+      <li><strong>&ldquo;We work for rewards, not awards.&rdquo;</strong>It&rsquo;s Shaggy&rsquo;s saying. Awards are great, but sales and paid shows come from music designed to reach bigger and bigger audiences. I&rsquo;ll talk about what that means for a songwriter who wants to earn a living from their songs.</li>
+      <li><strong>Coming back after years away.</strong>I hadn&rsquo;t written a song in years and had no system. So I wrote 30 songs in 30 days, played my manager the best 8, and he didn&rsquo;t have a single negative comment.</li>
+      <li><strong>Real paths to a full-time income from music.</strong>I spent years asking people how to turn music into a career and mostly got vague answers. I&rsquo;ll share the practical paths I wish someone had shown me.</li>
+    </ol>
+  </section>
+
+  <section id="intro">
+    <h2>Read-aloud intro</h2>
+    <p class="note">About 45 seconds. Written so you can read it out word for word.</p>
+    <div class="copy-card">
+      <p id="intro-text">Our guest today co-wrote one of the biggest songs of the 2000s. You know it: &ldquo;It Wasn&rsquo;t Me.&rdquo; It&rsquo;s just over 1.5 billion streams on Spotify, and it sits on a number one album, alongside &ldquo;Angel,&rdquo; that sold over 10 million copies. He&rsquo;s written hundreds of songs with Shaggy and worked with Maxi Priest and Brian &amp; Tony Gold. Performing with Shaggy, he played Madison Square Garden for Michael Jackson&rsquo;s 30th anniversary show, plus Saturday Night Live, The Tonight Show with Jay Leno and the Late Show with David Letterman. Then he stepped away from music for years. When he came back, he built his whole process around one idea: write the chorus first. His latest singles, &ldquo;Pull Up&rdquo; and &ldquo;Follow Me,&rdquo; picked up radio play in Jamaica, Miami, England and New York with very little promotion behind them. Now he&rsquo;s on a mission to show songwriters and musicians that there are real paths to a full-time income from music. Please welcome Ricky &ldquo;RikRok&rdquo; Ducent.</p>
+      <button class="copy-btn" data-copy="intro-text">Copy intro</button>
+    </div>
+  </section>
+
+  <section id="bio">
+    <h2>Short bio</h2>
+    <p class="note">For show notes and episode descriptions.</p>
+    <div class="copy-card">
+      <p id="bio-text">Ricky &ldquo;RikRok&rdquo; Ducent is a UK-born Jamaican singer-songwriter who co-wrote &ldquo;It Wasn&rsquo;t Me&rdquo; and &ldquo;Angel&rdquo; with Shaggy. Today he teaches Chorus First, a songwriting method built on how his biggest hits were written, and shows songwriters realistic paths to a full-time income from music. Find him at gigfanatic.com and @gigfanatic on Instagram.</p>
+      <button class="copy-btn" data-copy="bio-text">Copy bio</button>
+    </div>
+  </section>
+
+  <section id="story">
+    <h2>My story</h2>
+    <p>In my twenties I spent about five years trying to break into music. I wrote countless songs, some got recorded by local acts, and people said I was a good writer. Nothing took off. My school friends had jobs and families. I had a chemistry degree I wasn&rsquo;t using, and I was ready to take a lab job and admit defeat.</p>
+    <p>My Dad ran a bakery and loved music more than anyone I knew. He wouldn&rsquo;t let me quit. He bought me a plane ticket to stay with my brother in Florida and clear my head, and in those two weeks I got an offer to replace a vocalist who&rsquo;d left a quartet. Not long after, I was introduced to Shaggy&rsquo;s manager.</p>
+    <p>What I didn&rsquo;t understand for years was this: my most successful songs were written chorus first. I just didn&rsquo;t know it.</p>
+    <p>It finally clicked much later, through a radio job, a pile of songwriting books and a challenge to write 30 songs in 30 days. Now it&rsquo;s the only way I write, and it&rsquo;s what I teach.</p>
+  </section>
+
+  <section id="credits">
+    <h2>Credits and highlights</h2>
+    <ul class="credits">
+      <li>Co-wrote &ldquo;It Wasn&rsquo;t Me&rdquo; (just over 1.5 billion Spotify streams) and &ldquo;Angel&rdquo; (over 800 million), both on Shaggy&rsquo;s #1 album that sold over 10 million copies</li>
+      <li>Co-wrote &ldquo;Strength of a Woman&rdquo;, &ldquo;Hope&rdquo; (<em>For Love of the Game</em> soundtrack), &ldquo;Get My Party On&rdquo; (Shaggy featuring Chaka Khan) and &ldquo;Bonafide Girl&rdquo;</li>
+      <li>Hundreds of songs written with Shaggy</li>
+      <li>Wrote with Maxi Priest and Brian &amp; Tony Gold</li>
+      <li>Performed with Shaggy at Madison Square Garden for Michael Jackson&rsquo;s 30th anniversary show, and on Saturday Night Live, The Tonight Show with Jay Leno, the Late Show with David Letterman, The Rosie O&rsquo;Donnell Show and The Queen Latifah Show</li>
+      <li>Shared the stage with Nelly, Shakira, Nelly Furtado and many more</li>
+      <li>Toured Australia and New Zealand with Shaggy, on a bill with Eddy Grant and Arrested Development</li>
+      <li>Opening act on the US leg of the Reggae Sunsplash tour headlined by UB40, on a bill with Third World, Maxi Priest and Toots Hibbert</li>
+      <li>Former radio morning-show host</li>
+      <li>Long-time ASCAP member</li>
+      <li>2025&ndash;2026 singles &ldquo;Pull Up&rdquo; and &ldquo;Follow Me&rdquo; picked up radio play in Jamaica, Miami, England and New York</li>
+      <li>Creator of the Chorus First Songwriting course</li>
+    </ul>
+  </section>
+
+  <section id="photos">
+    <h2>Photos</h2>
+    <p class="note">Free to use for episode artwork, show notes and social posts. Click a photo for the full-size file.</p>
+    <div class="photos">
+      <a class="photo" href="assets/ricky-ducent-headshot-1.jpg" download style="text-decoration:none">
+        <img src="assets/ricky-ducent-headshot-1-web.jpg" alt="Ricky Ducent headshot" loading="lazy">
+        <div><b>Headshot 1</b>Download</div>
+      </a>
+      <a class="photo" href="assets/ricky-ducent-headshot-2.jpg" download style="text-decoration:none">
+        <img src="assets/ricky-ducent-headshot-2-web.jpg" alt="Ricky Ducent headshot in the studio" loading="lazy">
+        <div><b>Headshot 2</b>Download</div>
+      </a>
+      <a class="photo" href="assets/ricky-ducent-in-studio.jpg" download style="text-decoration:none">
+        <img src="assets/ricky-ducent-in-studio-web.jpg" alt="Ricky Ducent working in the studio" loading="lazy" style="object-position:40% 50%">
+        <div><b>In the studio</b>Download</div>
+      </a>
+    </div>
+    <a class="dl-all" href="assets/ricky-ducent-press-photos.zip" download>Download all photos (.zip)</a>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Contact</h2>
+      <p>For bookings and anything you need for the episode:</p>
+      <p><a href="mailto:ricky@gigfanatic.com">ricky@gigfanatic.com</a></p>
+      <p style="margin-top:12px">Website: <a href="https://gigfanatic.com">gigfanatic.com</a> &middot; Instagram: <a href="https://instagram.com/gigfanatic">@gigfanatic</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>&copy; GigFanatic &middot; <a href="https://gigfanatic.com">gigfanatic.com</a></footer>
+
+<script>
+  document.querySelectorAll('.copy-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var text = document.getElementById(btn.dataset.copy).innerText;
+      var label = btn.textContent;
+      try {
+        navigator.clipboard.writeText(text).then(function () {
+          btn.textContent = 'Copied';
+          setTimeout(function () { btn.textContent = label; }, 1800);
+        });
+      } catch (e) {}
+    });
+  });
+</script>
+</body>
+</html>
